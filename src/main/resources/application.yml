@@ -1,0 +1,17 @@
+server:
+  port: 8090
+
+app:
+  ollama:
+    base-url: http://localhost:11434
+    model-name: llama3
+    refine-model-name: qwen2.5
+    embedding-model-name: nomic-embed-text
+    timeout: 120
+  chroma:
+    base-url: http://localhost:8000
+    collection-name: kisa-security-docs
+  pdf:
+    data-dir: ./data
+    chunk-size: 1000
+    chunk-overlap: 200

@@ -1,0 +1,8 @@
+build/
+.gradle/
+.idea/
+*.iml
+out/
+data/*.pdf
+vectorstore/
+.DS_Store
